@@ -1,0 +1,22 @@
+[
+    {
+        "title": "Shipment Planning",
+        "content": "Plan shipments in Logistics > Shipment Planning. Select sales orders to ship, group by destination or carrier. The system suggests optimal shipping routes. Assign carriers and schedule pickup. Generate shipping labels and packing lists automatically.",
+        "keywords": "shipment, planning, carrier, routing, labels"
+    },
+    {
+        "title": "Carrier Management",
+        "content": "Manage shipping carriers in Logistics > Carriers. Add carrier information including rates, service levels, and contact details. Negotiated rates can be loaded for automatic cost calculation. Track carrier performance metrics including on-time delivery and damage rates.",
+        "keywords": "carrier, management, rates, performance"
+    },
+    {
+        "title": "Shipment Tracking",
+        "content": "Track shipments in Logistics > Tracking. View real-time status using carrier integration. Customers can track their orders through the customer portal. The system sends automated notifications at key milestones (picked up, in transit, delivered). Exceptions are flagged for immediate attention.",
+        "keywords": "tracking, real-time, notifications, exceptions"
+    },
+    {
+        "title": "Returns Management",
+        "content": "Process customer returns in Logistics > Returns. Create return authorization, specify reason and condition. Receive returned items and inspect quality. Process refund or replacement based on policy. Update inventory accordingly. Analyze return patterns for quality improvement.",
+        "keywords": "returns, rma, refund, replacement, quality"
+    }
+]

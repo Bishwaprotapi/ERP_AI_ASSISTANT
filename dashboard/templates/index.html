@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ERP AI Assistant</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <h2>ERP AI Assistant</h2>
+            </div>
+            <nav class="nav">
+                <button class="nav-btn active" data-section="chat">
+                    <span>💬</span> Chat
+                </button>
+                <button class="nav-btn" data-section="history">
+                    <span>📜</span> History
+                </button>
+                <button class="nav-btn" data-section="upload">
+                    <span>📤</span> Upload
+                </button>
+                <button class="nav-btn" data-section="training">
+                    <span>🎓</span> Training
+                </button>
+                <button class="nav-btn" data-section="health">
+                    <span>🏥</span> Health
+                </button>
+            </nav>
+            <div class="language-toggle">
+                <button id="lang-en" class="lang-btn active">EN</button>
+                <button id="lang-bn" class="lang-btn">BN</button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Chat Section -->
+            <section id="chat-section" class="section active">
+                <div class="section-header">
+                    <h1>Chat with AI Assistant</h1>
+                    <button id="new-chat-btn" class="btn primary">New Chat</button>
+                </div>
+                <div class="chat-container">
+                    <div id="chat-messages" class="chat-messages">
+                        <div class="message assistant">
+                            <div class="message-content">
+                                <p>Hello! I'm your ERP AI Assistant. How can I help you today?</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="chat-input-container">
+                        <textarea id="chat-input" placeholder="Type your message here..." rows="2"></textarea>
+                        <button id="send-btn" class="btn primary">Send</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- History Section -->
+            <section id="history-section" class="section">
+                <div class="section-header">
+                    <h1>Conversation History</h1>
+                </div>
+                <div id="history-list" class="history-list">
+                    <!-- Conversations will be loaded here -->
+                </div>
+            </section>
+
+            <!-- Upload Section -->
+            <section id="upload-section" class="section">
+                <div class="section-header">
+                    <h1>Upload Documents</h1>
+                </div>
+                <div class="upload-container">
+                    <form id="upload-form" class="upload-form">
+                        <div class="form-group">
+                            <label for="file-input">Select File</label>
+                            <input type="file" id="file-input" accept=".pdf,.docx,.doc,.txt" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="category-select">Category</label>
+                            <select id="category-select" required>
+                                <option value="">Select Category</option>
+                                <option value="SOP">SOP</option>
+                                <option value="Manual">Manual</option>
+                                <option value="Training">Training</option>
+                                <option value="Policy">Policy</option>
+                            </select>
+                        </div>
+                        <button type="submit" class="btn primary">Upload</button>
+                    </form>
+                    <div id="upload-status" class="upload-status"></div>
+                    <div id="documents-list" class="documents-list">
+                        <!-- Documents will be loaded here -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Training Section -->
+            <section id="training-section" class="section">
+                <div class="section-header">
+                    <h1>Training Status</h1>
+                </div>
+                <div class="training-container">
+                    <div class="training-actions">
+                        <button id="build-index-btn" class="btn primary">Build Index</button>
+                        <button id="sync-docs-btn" class="btn secondary">Sync Documents</button>
+                    </div>
+                    <div id="training-status-list" class="training-status-list">
+                        <!-- Training status will be loaded here -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Health Section -->
+            <section id="health-section" class="section">
+                <div class="section-header">
+                    <h1>System Health</h1>
+                    <button id="refresh-health-btn" class="btn secondary">Refresh</button>
+                </div>
+                <div id="health-status" class="health-status">
+                    <!-- Health status will be loaded here -->
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

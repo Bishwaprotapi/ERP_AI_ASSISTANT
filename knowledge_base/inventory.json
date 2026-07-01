@@ -1,0 +1,22 @@
+[
+    {
+        "title": "Stock Receipt",
+        "content": "Receive stock in Inventory > Stock Receipt. Select the purchase order or create a manual receipt. Verify quantities against the delivery note. The system updates inventory levels automatically. Quality inspection can be required before stock is made available for use.",
+        "keywords": "stock receipt, receiving, purchase order, inspection"
+    },
+    {
+        "title": "Stock Transfer",
+        "content": "Transfer stock between warehouses or locations in Inventory > Stock Transfer. Select source and destination locations, specify items and quantities. The transfer can be scheduled for future date. Both locations are updated when transfer is confirmed.",
+        "keywords": "stock transfer, warehouse, location, movement"
+    },
+    {
+        "title": "Stock Adjustment",
+        "content": "Adjust stock levels for damage, loss, or errors in Inventory > Stock Adjustment. Select the item, specify adjustment quantity and reason. Adjustments require approval based on value. The system maintains adjustment history for audit purposes.",
+        "keywords": "stock adjustment, damage, loss, correction"
+    },
+    {
+        "title": "Inventory Valuation",
+        "content": "Inventory is valued using FIFO or weighted average methods. The system calculates inventory value in real-time. View valuation reports in Inventory > Reports. Valuation is used for financial statements and cost accounting.",
+        "keywords": "valuation, fifo, weighted average, cost"
+    }
+]

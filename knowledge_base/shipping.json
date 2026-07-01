@@ -1,0 +1,17 @@
+[
+    {
+        "title": "International Shipping",
+        "content": "International shipping requires additional documentation in Logistics > International Shipping. Generate commercial invoices, packing lists, and certificates of origin. The system calculates customs duties and taxes based on HS codes. Integration with customs systems enables electronic filing.",
+        "keywords": "international, customs, documentation, duties"
+    },
+    {
+        "title": "Freight Cost Calculation",
+        "content": "Freight costs are calculated based on weight, dimensions, distance, and carrier rates. The system supports multiple pricing models including flat rate, per kg, and zone-based. Actual freight costs can be captured and compared with estimated costs for variance analysis.",
+        "keywords": "freight, cost, calculation, pricing"
+    },
+    {
+        "title": "Container Management",
+        "content": "For bulk shipments, manage containers in Logistics > Containers. Track container utilization and optimize loading. The system provides 3D visualization for load planning. Monitor container movements and estimated arrival times.",
+        "keywords": "container, bulk, loading, utilization"
+    }
+]

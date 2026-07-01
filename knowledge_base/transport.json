@@ -1,0 +1,22 @@
+[
+    {
+        "title": "Fleet Management",
+        "content": "Manage company fleet in Transport > Fleet. Register vehicles with details including make, model, year, and registration. Track maintenance schedules and service history. Monitor fuel consumption and costs. The system sends alerts for scheduled maintenance and registration renewal.",
+        "keywords": "fleet, vehicles, maintenance, fuel"
+    },
+    {
+        "title": "Route Optimization",
+        "content": "Optimize delivery routes in Transport > Routing. Input delivery locations and constraints. The system calculates optimal routes considering traffic, distance, and time windows. Route plans can be assigned to drivers. Real-time traffic updates enable dynamic re-routing.",
+        "keywords": "route, optimization, traffic, delivery"
+    },
+    {
+        "title": "Driver Management",
+        "content": "Manage drivers in Transport > Drivers. Maintain driver profiles with licenses, certifications, and training records. Track driving hours to comply with regulations. Monitor driver performance including safety metrics and fuel efficiency. Assign drivers to vehicles and routes.",
+        "keywords": "driver, management, license, performance"
+    },
+    {
+        "title": "Transport Costing",
+        "content": "Calculate transport costs in Transport > Costing. Track fuel, maintenance, tolls, and driver costs. Allocate costs to shipments or cost centers. Compare actual costs against standard costs. Analyze cost per km and cost per shipment for optimization opportunities.",
+        "keywords": "transport, costing, fuel, maintenance, analysis"
+    }
+]

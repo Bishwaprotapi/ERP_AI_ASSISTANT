@@ -1,0 +1,22 @@
+[
+    {
+        "title": "Employee Onboarding",
+        "content": "New employee onboarding starts in HR > Employee Management. Create employee profile with personal details, job information, and emergency contacts. Assign user credentials for system access. Schedule orientation sessions and assign training modules. The system will automatically send welcome emails and setup required access.",
+        "keywords": "onboarding, new employee, profile, credentials, orientation"
+    },
+    {
+        "title": "Leave Management",
+        "content": "Employees can request leave through HR > Leave Management. Select leave type (annual, sick, maternity, etc.), specify dates, and provide reason. The request is routed to the manager for approval. Approved leave updates the leave balance automatically. Managers can view team leave calendar.",
+        "keywords": "leave, request, approval, balance, calendar"
+    },
+    {
+        "title": "Payroll Processing",
+        "content": "Payroll is processed monthly through HR > Payroll. The system calculates salaries based on attendance, overtime, and deductions. Review payroll summary before finalizing. Once approved, payslips are generated and can be emailed to employees. Integration with banking system enables direct deposit.",
+        "keywords": "payroll, salary, processing, payslip, direct deposit"
+    },
+    {
+        "title": "Performance Evaluation",
+        "content": "Performance evaluations are conducted annually through HR > Performance. Managers set goals for employees, track progress throughout the year, and provide ratings. The system supports 360-degree feedback including peer and self-assessment. Results are used for salary adjustments and promotions.",
+        "keywords": "performance, evaluation, goals, feedback, rating"
+    }
+]

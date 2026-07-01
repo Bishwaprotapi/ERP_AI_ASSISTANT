@@ -1,0 +1,22 @@
+[
+    {
+        "title": "Sales Order Creation",
+        "content": "Create sales orders in Sales > Sales Orders. Select customer, add products with quantities and prices. The system checks inventory availability and reserves stock. Apply discounts if authorized. Submit order for confirmation. Customer receives order confirmation email.",
+        "keywords": "sales order, so, customer, products, inventory"
+    },
+    {
+        "title": "Customer Management",
+        "content": "Manage customer information in Sales > Customers. Create customer profiles with contact details, billing and shipping addresses. Set credit limits and payment terms. Track customer orders and payment history. The system supports customer segmentation.",
+        "keywords": "customer, management, profile, credit limit"
+    },
+    {
+        "title": "Quotation Management",
+        "content": "Create quotations for potential customers in Sales > Quotations. Add products and pricing with validity period. Quotations can be converted to sales orders upon acceptance. Track quotation status and conversion rate. Send quotations directly from the system.",
+        "keywords": "quotation, quote, pricing, conversion"
+    },
+    {
+        "title": "Sales Analysis",
+        "content": "Analyze sales performance in Sales > Reports. View sales by product, customer, region, and sales representative. Track trends and compare with previous periods. The system provides forecasting based on historical data. Reports help identify growth opportunities.",
+        "keywords": "sales analysis, reports, forecasting, trends"
+    }
+]

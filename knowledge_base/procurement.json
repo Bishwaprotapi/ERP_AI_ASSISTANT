@@ -1,0 +1,22 @@
+[
+    {
+        "title": "Purchase Order Creation",
+        "content": "To create a purchase order, navigate to Procurement > Purchase Orders. Click on 'New Purchase Order'. Select the vendor, add items with quantities and prices. Review the order details and submit for approval. The system will automatically calculate totals and tax.",
+        "keywords": "purchase order, po, create, vendor, items, approval"
+    },
+    {
+        "title": "Vendor Registration",
+        "content": "New vendors must be registered in the system before creating purchase orders. Go to Procurement > Vendor Management. Click 'Add Vendor'. Fill in vendor details including name, address, contact information, and tax ID. Upload required documents and submit for verification.",
+        "keywords": "vendor, registration, supplier, add, verification"
+    },
+    {
+        "title": "Purchase Order Approval",
+        "content": "Purchase orders require approval based on the total amount. Orders under $10,000 require manager approval. Orders between $10,000 and $50,000 require director approval. Orders above $50,000 require executive approval. Approvers can view pending orders in their approval queue.",
+        "keywords": "approval, workflow, manager, director, executive, limit"
+    },
+    {
+        "title": "Procurement Reports",
+        "content": "Generate procurement reports from Procurement > Reports. Available reports include purchase order summary, vendor performance, spending analysis, and budget utilization. Reports can be exported in PDF or Excel format.",
+        "keywords": "reports, analysis, spending, budget, export"
+    }
+]

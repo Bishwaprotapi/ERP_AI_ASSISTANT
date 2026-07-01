@@ -1,0 +1,22 @@
+[
+    {
+        "title": "Production Planning",
+        "content": "Plan production in Manufacturing > Production Planning. Create production orders based on sales orders or forecast. The system performs material requirements planning (MRP) to calculate needed materials. Schedule production on work centers considering capacity constraints.",
+        "keywords": "production, planning, mrp, scheduling, capacity"
+    },
+    {
+        "title": "Bill of Materials",
+        "content": "Define bill of materials (BOM) in Manufacturing > BOM. Specify raw materials, sub-assemblies, and quantities required for each finished product. BOMs can have multiple versions. The system supports phantom items and alternate BOMs.",
+        "keywords": "bom, bill of materials, components, versions"
+    },
+    {
+        "title": "Work Order Execution",
+        "content": "Execute work orders in Manufacturing > Work Orders. Release work orders to the shop floor. Track progress through each operation. Record labor hours and material consumption. The system supports barcode scanning for data collection. Quality checks can be required at each operation.",
+        "keywords": "work order, execution, shop floor, tracking, quality"
+    },
+    {
+        "title": "Quality Control",
+        "content": "Implement quality control in Manufacturing > Quality. Define inspection plans and acceptance criteria. Perform incoming, in-process, and final inspections. Record inspection results and generate certificates of analysis. Non-conforming items are flagged for review and disposition.",
+        "keywords": "quality, inspection, control, non-conforming"
+    }
+]

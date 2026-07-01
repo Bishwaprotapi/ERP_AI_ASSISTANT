@@ -1,0 +1,22 @@
+[
+    {
+        "title": "Accounts Payable",
+        "content": "Manage accounts payable in Finance > Accounts Payable. Record vendor invoices, match with purchase orders and goods receipts. Process payments based on payment terms. The system supports partial payments and payment scheduling. All transactions are recorded for audit trail.",
+        "keywords": "accounts payable, ap, invoices, payments, matching"
+    },
+    {
+        "title": "Accounts Receivable",
+        "content": "Accounts receivable is managed in Finance > Accounts Receivable. Create customer invoices from sales orders. Track payment status and send reminders for overdue payments. Apply customer payments to open invoices. The system provides aging reports and collection metrics.",
+        "keywords": "accounts receivable, ar, invoices, collections, aging"
+    },
+    {
+        "title": "Budget Management",
+        "content": "Budgets are created and managed in Finance > Budgets. Define annual budgets by department and cost center. Track actual spending against budget throughout the year. The system provides variance analysis and alerts when spending approaches budget limits.",
+        "keywords": "budget, planning, variance, tracking, alerts"
+    },
+    {
+        "title": "Financial Reporting",
+        "content": "Generate financial reports from Finance > Reports. Standard reports include balance sheet, income statement, cash flow statement, and trial balance. Custom reports can be created using the report builder. Reports can be scheduled for automatic generation and email delivery.",
+        "keywords": "financial reports, balance sheet, income statement, cash flow"
+    }
+]
